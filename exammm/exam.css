@@ -1,0 +1,9 @@
+
+body { background: lightgray; padding: 20px; }
+h1 { text-align: center; text-decoration: underline; color: green; }
+table { width: 100%; border-collapse: collapse; background: white; margin:100px;}
+th, td { border: 1px solid black; padding: 8px; text-align: left; }
+th { background: green; color: white; }
+
+input, button { padding: 8px; }
+td form { display: inline; }
